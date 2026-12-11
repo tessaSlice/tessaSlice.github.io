@@ -65,7 +65,7 @@
     --accent-hover: #873b26;
     --accent-ink: #fffaf4;
 
-    /* Hamburger nav, resume download, and the terminal dock share this width. */
+    /* The terminal script reads this. A media query has to spell the width out. */
     --nav-breakpoint: 768px;
 }
 
@@ -296,7 +296,7 @@ header {
 }
 
 /* Responsive Styles */
-@media (max-width: var(--nav-breakpoint)) {
+@media (max-width: 768px) {
     .nav-links {
         display: none;
         flex-direction: column;

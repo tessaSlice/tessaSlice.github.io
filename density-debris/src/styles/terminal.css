@@ -161,7 +161,7 @@
 
 .term-field input:focus { outline: none; }
 
-@media (width > var(--nav-breakpoint)) {
+@media (width > 768px) {
     .phone-dock { display: none; }
     .desktop-dock { display: block; }
 

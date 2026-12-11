@@ -64,6 +64,9 @@
     --accent: #a3472f;
     --accent-hover: #873b26;
     --accent-ink: #fffaf4;
+
+    /* Hamburger nav, resume download, and the terminal dock share this width. */
+    --nav-breakpoint: 768px;
 }
 
 /* Dark page gets a cream bar. */
@@ -92,7 +95,6 @@ html {
     min-height: 100%;
     background-color: var(--background-color, var(--default-background-color));
     font-family: "Comfortaa", "Trebuchet MS", "Segoe UI", sans-serif;
-    scrollbar-gutter: stable;
 }
 
 /* Body Styles */
@@ -248,7 +250,7 @@ button#theme-toggle {
     display: none;
 }
 
-/* Hidden above 768px. z-index 4 is what wins when the button is shown. */
+/* Shown at --nav-breakpoint and below. z-index 4 keeps it above the open menu. */
 .hamburger-menu {
     display: none;
     font-size: 2rem;
@@ -294,7 +296,7 @@ header {
 }
 
 /* Responsive Styles */
-@media (max-width: 768px) {
+@media (max-width: var(--nav-breakpoint)) {
     .nav-links {
         display: none;
         flex-direction: column;

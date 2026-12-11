@@ -319,11 +319,13 @@ header {
         display: flex;
         background-color: var(--nav-background-color);
         color: var(--nav-text-color);
+        /* Above the project-card GitHub badges, which are also z-index 2. */
+        z-index: 3;
     }
 
     .hamburger-menu {
         display: block;
-        z-index: 3;
+        z-index: 4;
         color: var(--nav-text-color);
     }
 

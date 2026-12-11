@@ -65,7 +65,7 @@
     --accent-hover: #873b26;
     --accent-ink: #fffaf4;
 
-    /* The terminal script reads this. A media query has to spell the width out. */
+    /* terminal.css compares this length. A @media rule cannot read it, so those queries still say 768px. */
     --nav-breakpoint: 768px;
 }
 

@@ -161,7 +161,6 @@
 
 .term-field input:focus { outline: none; }
 
-/* Wider than --nav-breakpoint. @media cannot read that variable, so this is how far the viewport passes it. */
 @property --nav-over {
     syntax: "<length>";
     inherits: true;

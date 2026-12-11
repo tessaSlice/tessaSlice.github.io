@@ -64,8 +64,6 @@
     --accent: #a3472f;
     --accent-hover: #873b26;
     --accent-ink: #fffaf4;
-
-    /* terminal.css compares this length. A @media rule cannot read it, so those queries still say 768px. */
     --nav-breakpoint: 768px;
 }
 
@@ -250,7 +248,7 @@ button#theme-toggle {
     display: none;
 }
 
-/* Shown at --nav-breakpoint and below. z-index 4 keeps it above the open menu. */
+/* Hamburger Menu Styles */
 .hamburger-menu {
     display: none;
     font-size: 2rem;

@@ -87,7 +87,10 @@
     }
 
     function wide() {
-        return window.matchMedia("(min-width: 769px)").matches;
+        const breakpoint = getComputedStyle(document.documentElement)
+            .getPropertyValue("--nav-breakpoint")
+            .trim();
+        return window.matchMedia(`(width > ${breakpoint})`).matches;
     }
 
     function promptText() {

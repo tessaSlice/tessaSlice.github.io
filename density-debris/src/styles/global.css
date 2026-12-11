@@ -147,7 +147,6 @@ h1 {
 
 /* Button Styles */
 button#theme-toggle {
-    padding: 0;
     background-color: transparent;
     color: var(--nav-text-color);
     border-radius: 5px;
@@ -161,10 +160,13 @@ button#theme-toggle {
 
 #theme-icon-light,
 #theme-icon-dark {
-    display: inline-flex;
     align-items: center;
     justify-content: center;
     line-height: 0;
+}
+
+#theme-icon-light {
+    display: inline-flex;
 }
 
 #theme-toggle:hover,
@@ -203,15 +205,9 @@ button#theme-toggle {
     align-items: center;
 }
 
-.nav-links {
-    display: flex;
-    align-items: center;
-}
-
 .nav-links a {
     display: block;
     text-align: center;
-    padding: 10px 0;
     text-decoration: none;
     font-family: inherit;
     font-size: 1rem;
@@ -228,7 +224,9 @@ button#theme-toggle {
 .nav-icon {
     font-size: 40px;
     color: var(--nav-text-color);
-    transition: transform 0.5s ease;
+    visibility: visible;
+    opacity: 1;
+    transition: visibility 0s, opacity 0.2s linear;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -250,7 +248,7 @@ button#theme-toggle {
     display: none;
 }
 
-/* Hamburger Menu Styles */
+/* Hidden above 768px. z-index 4 is what wins when the button is shown. */
 .hamburger-menu {
     display: none;
     font-size: 2rem;
@@ -280,8 +278,6 @@ header {
     }
 
     .nav-links a {
-        color: var(--nav-text-color);
-        text-decoration: none;
         margin: 0 10px;
         transition: background-color 1s ease;
         cursor: pointer;
@@ -313,6 +309,7 @@ header {
         box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
         overflow-y: auto;
         justify-content: center;
+        align-items: center;
     }
 
     .nav-links.expanded {
@@ -332,19 +329,12 @@ header {
         display: none;
     }
 
-    .nav-right {
-        flex-direction: row;
-        align-items: center;
-    }
-
     .home-icon.mobile {
         display: block;
     }
 
-    .nav-links a,
-    button#theme-toggle {
+    .nav-links a {
         padding: 1rem;
-        text-align: center;
     }
 
     .theme-slot {
@@ -386,12 +376,6 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
-}
-
-.nav-icon {
-    visibility: visible;
-    opacity: 1;
-    transition: visibility 0s, opacity 0.2s linear;
 }
 
 .nav-text {

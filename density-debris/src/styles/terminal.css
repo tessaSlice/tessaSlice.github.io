@@ -1,12 +1,12 @@
 /* Terminal mode. Page colors come from the dark theme tokens in global.css. */
 .terminal-app {
     display: none;
-    --term-dock: #1e1a17;
-    --term-dock-line: #3d342c;
-    --term-muted: #cbbba6;
-    --term-faint: #8a7568;
-    --term-well: #2a2520;
-    --term-well-line: #5c5148;
+    --term-dock: #0d131a;
+    --term-dock-line: #6e88a4;
+    --term-muted: #c5d4e6;
+    --term-faint: #93a8c0;
+    --term-well: #1a2430;
+    --term-well-line: #7f96b0;
 }
 
 [data-theme="dark"] .terminal-app {
